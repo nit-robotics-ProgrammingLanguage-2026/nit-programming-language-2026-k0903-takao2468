@@ -6,24 +6,30 @@ int main(void)
 {
     int i;
     int data[NUM];
-    int max = 0;
-    int min = 0;
+
     scanf("%d", &data[0]);
     for (i = 1; i < NUM; i++)
     {
         scanf(",%d", &data[i]);
     }
+
+    int max = data[0];
+    int min = data[0];
+
     for (i = 0; i < NUM; i++)
     {
         if (data[i] > max)
         {
             max = data[i];
         }
+
         if (data[i] < min)
         {
             min = data[i];
         }
     }
+
     printf("%d,%d", max, min);
+
     return 0;
 }
